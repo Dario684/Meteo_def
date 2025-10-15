@@ -1,0 +1,62 @@
+# Dipendenze del progetto
+############################
+
+# Node modules - ignora la cartella delle dipendenze per entrambi i progetti (backend e frontend)
+# (Assumi che il frontend sia gestito all'interno di una cartella 'client' o 'frontend', ma anche al root)
+/node_modules
+/frontend/node_modules
+/client/node_modules
+
+# File di lock generati dai gestori di pacchetti
+package-lock.json
+npm-debug.log
+yarn.lock
+.yarn-integrity
+.pnp.*
+
+# Build, output e file temporanei
+###################################
+
+# File compilati e di build (backend)
+/dist
+/build
+/lib
+
+# File compilati e di build (frontend React - spesso 'build' o 'dist' all'interno della cartella)
+/frontend/build
+/client/build
+/frontend/dist
+/client/dist
+
+# Cartelle e file temporanei
+.tmp
+.cache
+coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+.eslintcache
+
+# Variabili d'ambiente e configurazioni locali
+################################################
+
+# Variabili d'ambiente (essenziali da ignorare per sicurezza!)
+.env
+.env.local
+.env.*.local
+.DS_Store # Mac/Finder
+Thumbs.db # Windows
+
+# Configurazione di IDE e editor
+#################################
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs (WebStorm, IntelliJ)
+.idea/
+
+# Editor/OS specifici (da aggiungere se necessario)
+# *~
+# \#*#
+# .swp
